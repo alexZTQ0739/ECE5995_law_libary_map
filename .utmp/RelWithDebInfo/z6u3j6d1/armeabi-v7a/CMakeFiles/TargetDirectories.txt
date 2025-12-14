@@ -1,0 +1,5 @@
+D:/D_Unity/BM_test/.utmp/RelWithDebInfo/z6u3j6d1/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/D_Unity/BM_test/.utmp/RelWithDebInfo/z6u3j6d1/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+D:/D_Unity/BM_test/.utmp/RelWithDebInfo/z6u3j6d1/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+D:/D_Unity/BM_test/.utmp/RelWithDebInfo/z6u3j6d1/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+D:/D_Unity/BM_test/.utmp/RelWithDebInfo/z6u3j6d1/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir
